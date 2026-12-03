@@ -30834,5 +30834,31 @@
     "start_date_local": "2026-11-22T09:24:25Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-27",
+    "distance": 1971.5,
+    "elevation_gain": 13.5,
+    "id": "21206144509",
+    "moving_time": 1326.0,
+    "name": "Sentrum Scene - Aker brygge",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-27T08:23:42Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 27826.2,
+    "elevation_gain": 43.0,
+    "id": "21203683790",
+    "moving_time": 2854.0,
+    "name": "Zwift - Sweet Spot Ramps - 30min",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T16:33:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
