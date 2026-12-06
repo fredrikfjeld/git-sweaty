@@ -21365,6 +21365,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21203683790",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 13,
+      "name": "Bj\u00f8rnemyr rundtur",
+      "subtype": "EBikeRide",
+      "type": "EBikeRide",
+      "url": "https://www.strava.com/activities/21249907692",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -37440,6 +37449,15 @@
           "distance": 6650.0,
           "elevation_gain": 88.8,
           "moving_time": 1049.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21249907692"
+          ],
+          "count": 1,
+          "distance": 7271.0,
+          "elevation_gain": 176.2,
+          "moving_time": 2080.0
         }
       },
       "GravelRide": {
@@ -38813,7 +38831,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:09:09.214465+00:00",
+  "generated_at": "2026-12-06T22:15:34.453485+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5655217",
   "repo": "fredrikfjeld/git-sweaty",

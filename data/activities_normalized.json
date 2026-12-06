@@ -30860,5 +30860,18 @@
     "start_date_local": "2026-12-02T16:33:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 7271.0,
+    "elevation_gain": 176.2,
+    "id": "21249907692",
+    "moving_time": 2080.0,
+    "name": "Bj\u00f8rnemyr rundtur",
+    "raw_activity_type": "EBikeRide",
+    "raw_type": "EBikeRide",
+    "start_date_local": "2026-12-06T13:10:21Z",
+    "type": "EBikeRide",
+    "year": 2026
   }
 ]
