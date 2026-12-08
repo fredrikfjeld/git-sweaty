@@ -30873,5 +30873,31 @@
     "start_date_local": "2026-12-06T13:10:21Z",
     "type": "EBikeRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 7134.2,
+    "elevation_gain": 145.0,
+    "id": "21263228526",
+    "moving_time": 973.0,
+    "name": "Zwift - Grand Central Circuit in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T18:24:46Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 13016.4,
+    "elevation_gain": 73.0,
+    "id": "21263538556",
+    "moving_time": 1352.0,
+    "name": "Zwift - Croissant in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T18:44:15Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
