@@ -30912,5 +30912,18 @@
     "start_date_local": "2026-12-08T15:58:15Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 9297.3,
+    "elevation_gain": 3.5,
+    "id": "21320929752",
+    "moving_time": 3114.0,
+    "name": "Sk\u00f8yter p\u00e5 Langen",
+    "raw_activity_type": "IceSkate",
+    "raw_type": "IceSkate",
+    "start_date_local": "2026-12-12T15:02:58Z",
+    "type": "IceSkate",
+    "year": 2026
   }
 ]
