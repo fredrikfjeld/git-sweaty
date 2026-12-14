@@ -30925,5 +30925,44 @@
     "start_date_local": "2026-12-12T15:02:58Z",
     "type": "IceSkate",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 6586.8,
+    "elevation_gain": 25.0,
+    "id": "21332411425",
+    "moving_time": 721.0,
+    "name": "Zwift - Classique in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T15:05:35Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 8816.0,
+    "elevation_gain": 71.0,
+    "id": "21332616031",
+    "moving_time": 1005.0,
+    "name": "Zwift - The Epiloch in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T15:18:20Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 13071.0,
+    "elevation_gain": 48.0,
+    "id": "21332900643",
+    "moving_time": 1370.0,
+    "name": "Zwift - Beach Island Loop in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T15:35:53Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
