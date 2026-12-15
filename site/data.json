@@ -21437,6 +21437,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21332900643",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 8,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21339974437",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38855,6 +38864,15 @@
           "distance": 3521.9,
           "elevation_gain": 12.0,
           "moving_time": 2363.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21339974437"
+          ],
+          "count": 1,
+          "distance": 1944.0,
+          "elevation_gain": 13.3,
+          "moving_time": 1271.0
         }
       },
       "WeightTraining": {
@@ -38933,7 +38951,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:26:18.222264+00:00",
+  "generated_at": "2026-12-15T11:50:34.663277+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5655217",
   "repo": "fredrikfjeld/git-sweaty",
