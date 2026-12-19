@@ -21484,12 +21484,93 @@
       "year": 2026
     },
     {
+      "date": "2026-12-15",
+      "hour": 15,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399359407",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 8,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399359243",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 16,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399359404",
+      "year": 2026
+    },
+    {
       "date": "2026-12-17",
       "hour": 17,
       "name": "Zwift - Richmond Circuit in Richmond",
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21379351076",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 15,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399359250",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 8,
+      "name": "Sentrum Scene - Aker brygge",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399359436",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 15,
+      "name": "Ettermiddag med g\u00e5tur",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21399528803",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 13,
+      "name": "Zwift - Greater London Flat in London",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21398291704",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 13,
+      "name": "Zwift - Neon Flats in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21398584596",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Zwift - Lady Liberty in New York",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21398885796",
       "year": 2026
     }
   ],
@@ -38822,6 +38903,17 @@
           "distance": 17093.6,
           "elevation_gain": 168.0,
           "moving_time": 1944.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21398291704",
+            "21398584596",
+            "21398885796"
+          ],
+          "count": 3,
+          "distance": 40418.2,
+          "elevation_gain": 335.0,
+          "moving_time": 4509.0
         }
       },
       "Walk": {
@@ -38941,12 +39033,34 @@
         },
         "2026-12-15": {
           "activity_ids": [
-            "21353042130"
+            "21353042130",
+            "21399359407"
           ],
-          "count": 1,
-          "distance": 2151.8,
-          "elevation_gain": 14.3,
-          "moving_time": 1538.0
+          "count": 2,
+          "distance": 3982.0,
+          "elevation_gain": 21.1,
+          "moving_time": 2561.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21399359243",
+            "21399359404"
+          ],
+          "count": 2,
+          "distance": 4213.0,
+          "elevation_gain": 22.7,
+          "moving_time": 2843.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21399359250",
+            "21399359436",
+            "21399528803"
+          ],
+          "count": 3,
+          "distance": 5344.900000000001,
+          "elevation_gain": 26.700000000000003,
+          "moving_time": 3904.0
         }
       },
       "WeightTraining": {
@@ -39025,7 +39139,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:30:06.788844+00:00",
+  "generated_at": "2026-12-19T19:00:05.978801+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5655217",
   "repo": "fredrikfjeld/git-sweaty",
