@@ -31159,5 +31159,44 @@
     "start_date_local": "2026-12-19T14:22:01Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 12704.0,
+    "elevation_gain": 68.0,
+    "id": "21422413239",
+    "moving_time": 1270.0,
+    "name": "Zwift - Sprinter's Playground in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T18:06:38Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 13134.8,
+    "elevation_gain": 114.0,
+    "id": "21422671594",
+    "moving_time": 1392.0,
+    "name": "Zwift - London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T18:29:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 3745.8,
+    "elevation_gain": 10.1,
+    "id": "21423815716",
+    "moving_time": 2522.0,
+    "name": "Sentrum Scene - Aker brygge",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-21T15:28:14Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
