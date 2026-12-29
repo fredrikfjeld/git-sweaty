@@ -31211,5 +31211,18 @@
     "start_date_local": "2026-12-27T14:07:24Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 38728.1,
+    "elevation_gain": 18.0,
+    "id": "21510955675",
+    "moving_time": 3634.0,
+    "name": "Zwift - Xert: SMART - Repeated Attacks - 60 - 3.5",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-29T15:29:15Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
