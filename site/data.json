@@ -21626,6 +21626,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21523166830",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 13,
+      "name": "Sn\u00f8mann og m\u00e5keri \ud83c\udf86",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21533740887",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -39236,10 +39245,21 @@
           "elevation_gain": 0.0,
           "moving_time": 1391.0
         }
+      },
+      "Workout": {
+        "2026-12-31": {
+          "activity_ids": [
+            "21533740887"
+          ],
+          "count": 1,
+          "distance": 304.1,
+          "elevation_gain": 0.0,
+          "moving_time": 492.0
+        }
       }
     }
   },
-  "generated_at": "2026-12-30T23:43:09.898030+00:00",
+  "generated_at": "2026-12-31T21:12:38.552814+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5655217",
   "repo": "fredrikfjeld/git-sweaty",

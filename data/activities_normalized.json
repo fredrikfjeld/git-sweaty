@@ -31237,5 +31237,18 @@
     "start_date_local": "2026-12-30T15:08:43Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 304.1,
+    "elevation_gain": 0.0,
+    "id": "21533740887",
+    "moving_time": 492.0,
+    "name": "Sn\u00f8mann og m\u00e5keri \ud83c\udf86",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-31T13:08:56Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
